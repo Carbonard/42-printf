@@ -13,6 +13,7 @@ OBJ = $(SRC:%.c=%.o)
 all: $(NAME)
 
 $(NAME): $(OBJ) $(LIBFT)
+	@cp $(LIBFT) $(NAME)
 	@ar rcs $(NAME) $(OBJ)
 
 $(LIBFT):

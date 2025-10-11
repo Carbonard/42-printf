@@ -67,12 +67,12 @@ int	print_unsigned(unsigned long n, char c, t_flags *flags)
 	size_t	len;
 	size_t	i;
 
-	if (c == 'u')
-		str_num = ft_utoa_base(n, "0123456789");
-	else if (c == 'x')
+	if (c == 'x')
 		str_num = ft_utoa_base(n, "0123456789abcdef");
 	else if (c == 'X')
 		str_num = ft_utoa_base(n, "0123456789ABCDEF");
+	else
+		str_num = ft_utoa_base(n, "0123456789");
 	len = ft_strlen(str_num);
 	i = pre_print_nbr_width(1, flags, len);
 	i = pre_print_nbr_precision(1, i, flags, len);
