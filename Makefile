@@ -1,0 +1,32 @@
+.PHONY: all, clean, fclean, re, bonus
+
+LIBFT_DIR = ./libft
+LIBFT = $(LIBFT_DIR)/libft.a
+
+CFLAGS = -Wall -Werror -Wextra
+
+NAME = libftprintf.a
+HEADER = printf.h
+SRC = ft_printf.c ft_printf_utils.c prints.c
+OBJ = $(SRC:%.c=%.o)
+
+all: $(NAME)
+
+$(NAME): $(OBJ) $(LIBFT)
+	@ar rcs $(NAME) $(OBJ)
+
+$(LIBFT):
+	@make -C $(LIBFT_DIR)
+
+%.o: %.c $(HEADER) $(LIBFT)
+	cc -c $(CFLAGS) $< -I$(LIBFT_DIR) -L$(LIBFT_DIR) -lft
+
+clean:
+	make clean -C $(LIBFT_DIR)
+	rm -f $(OBJ)
+
+fclean: clean
+	make fclean -C $(LIBFT_DIR)
+	rm -f $(NAME)
+
+re: fclean all

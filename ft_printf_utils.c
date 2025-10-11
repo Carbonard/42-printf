@@ -15,7 +15,7 @@ int	intlen(long long num)
 	len = 0;
 	if (num < 0)
 	{
-		len++;
+		// len++;
 		num = -num;
 	}
 	while (num > 0)
@@ -25,8 +25,8 @@ int	intlen(long long num)
 	}
 	return (len);
 }
-
-size_t	pre_print_nbr(t_flags *flags, size_t len)
+#include <stdio.h>
+size_t	pre_print_nbr_width(int sgn, t_flags *flags, size_t len)
 {
 	size_t	i;
 	size_t	j;
@@ -34,10 +34,30 @@ size_t	pre_print_nbr(t_flags *flags, size_t len)
 	if (flags->precision < 0)
 		flags->precision = 1;
 	i = 0;
-	while (flags->align == 'r' && i + len < flags->width
-		&& i + flags->precision < flags->width)
+	if (sgn < 0 && flags->zero == '0')
+	{
+		write(FD, "-", 1);
+		i++;
+	}
+	j = 0;
+	if (sgn < 0 && flags->zero != '0')
+		j = 1;
+	while (flags->align == 'r' && i + j + len < flags->width
+		&& i + j + flags->precision < flags->width)
 	{
 		ft_putchar_fd(flags->zero, FD);
+		i++;
+	}
+	return (i);
+}
+
+size_t	pre_print_nbr_precision(int sgn, size_t i, t_flags *flags, size_t len)
+{
+	size_t	j;
+
+	if (sgn < 0 && flags->zero != '0')
+	{
+		write(FD, "-", 1);
 		i++;
 	}
 	j = 0;
