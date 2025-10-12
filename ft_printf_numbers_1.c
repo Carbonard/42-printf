@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_printf_numbers1.c                               :+:      :+:    :+:   */
+/*   ft_printf_numbers_1.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: rselva-2 <rselva-2@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/11 23:00:07 by rselva-2          #+#    #+#             */
-/*   Updated: 2025/10/12 13:44:50 by rselva-2         ###   ########.fr       */
+/*   Updated: 2025/10/12 14:41:02 by rselva-2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -103,6 +103,7 @@ int	print_int(int n, t_flags *flags)
 	else
 		str_num = ft_utoa_base(n, "0123456789");
 	ft_putstr_fd(str_num, FD);
+	free (str_num);
 	i = post_print_nbr(flags, i, len);
 	return (len + i);
 }
