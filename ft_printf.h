@@ -6,7 +6,7 @@
 /*   By: rselva-2 <rselva-2@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/11 23:00:39 by rselva-2          #+#    #+#             */
-/*   Updated: 2025/10/12 13:58:46 by rselva-2         ###   ########.fr       */
+/*   Updated: 2025/10/12 15:21:15 by rselva-2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,6 +54,7 @@ int		print_special_hex(unsigned long n, char c, t_flags *flags);
 int		print_pointer(void *ptr, t_flags *flags);
 // ft_printf_flags
 void	reset_flags(t_flags *flags);
+int	read_flags(const char *str, int i, va_list *args, t_flags *flags);
 void	set_flag(char f, t_flags *flags);
 // ft_printf.c
 int		ft_printf(const char *str, ...);
