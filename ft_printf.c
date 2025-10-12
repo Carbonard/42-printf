@@ -1,7 +1,15 @@
-//malloc, free, write, va_start, va_arg, va_copy, va_end
-#include <stdlib.h>
-#include <unistd.h>
-#include <stdarg.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_printf.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: rselva-2 <rselva-2@student.42madrid.com    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/10/11 23:00:14 by rselva-2          #+#    #+#             */
+/*   Updated: 2025/10/11 23:00:15 by rselva-2         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "ft_printf.h"
 
 static int	read_int(const char *str, int i, va_list *args, int *n)
@@ -25,12 +33,10 @@ static int	read_flags(const char *str, int i, va_list *args, t_flags *flags)
 {
 	int	n;
 
-	while (str[i] == '-' || str[i] == '0')
+	while (str[i] == '-' || str[i] == '0' || str[i] == ' ' || str[i] == '+'
+		|| str[i] == '#')
 	{
-		if (str[i] == '-')
-			flags->align = 'l';
-		else if (str[i] == '0')
-			flags->zero = '0';
+		set_flag(str[i], flags);
 		i++;
 	}
 	i = read_int(str, i, args, &n);
@@ -50,7 +56,10 @@ static int	write_conversion(char c, t_flags *flags,
 	va_list *args, int cnt)
 {
 	if (c == '%')
-		cnt += print_char('%', flags);
+	{
+		cnt += 1;
+		ft_putchar_fd('%', FD);
+	}
 	else if (c == 'c')
 		cnt += print_char(va_arg(*args, int), flags);
 	else if (c == 's')

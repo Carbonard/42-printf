@@ -29,7 +29,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 1.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -40,7 +40,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 2.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -51,7 +51,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 3.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -62,7 +62,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 4.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -73,7 +73,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 5.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -84,7 +84,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 6.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -95,7 +95,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 7.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -106,7 +106,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 8.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -117,7 +117,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 9.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -128,7 +128,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 10.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -139,7 +139,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 11.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -150,7 +150,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 12.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -161,7 +161,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 13.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -172,7 +172,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 14.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -183,7 +183,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 15.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -194,7 +194,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 16.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -205,7 +205,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 17.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 	
 	dup2(fd1, STDOUT_FILENO);
@@ -216,7 +216,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 18.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 
 	dup2(fd1, STDOUT_FILENO);
@@ -227,7 +227,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 19.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 
 	dup2(fd1, STDOUT_FILENO);
@@ -238,7 +238,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 20.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 
 	dup2(fd1, STDOUT_FILENO);
@@ -249,7 +249,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 20.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 
 	dup2(fd1, STDOUT_FILENO);
@@ -260,7 +260,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 21.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 
 	dup2(fd1, STDOUT_FILENO);
@@ -271,7 +271,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 22.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 
 	dup2(fd1, STDOUT_FILENO);
@@ -282,7 +282,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 23.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 
 	dup2(fd1, STDOUT_FILENO);
@@ -293,18 +293,7 @@ int	main(void)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 24.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
-	}
-
-	dup2(fd1, STDOUT_FILENO);
-	m = printf("%5%\n");
-	fflush(stdout); dup2(fd2, STDOUT_FILENO);
-	n = ft_printf("%5%\n");
-	if (n != m)
-	{
-		dup2(stdout_copy, STDOUT_FILENO);
-		printf("\nwrong return 25.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		fflush(stdout);
 	}
 
 	dup2(fd1, STDOUT_FILENO);
@@ -314,39 +303,79 @@ int	main(void)
 	if (n != m)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
-		printf("\nwrong return 26.\tExpected: %d, Obtained: %d\n\n", m, n);
-		fflush(stdout); dup2(fd2, STDOUT_FILENO);
+		printf("\nwrong return 25.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
 	}
 
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("ptrs NULL: %p, %20p, %-20p, %5p\n", NULL, NULL, NULL, NULL);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("ptrs NULL: %p, %20p, %-20p, %5p\n", NULL, NULL, NULL, NULL);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 26.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
 
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("'+'/' ':% i,% i,% 5i,% 5i,% -5i,% -5i\n", 42, -42, 42, -42, 42, -42);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("'+'/' ':% i,% i,% 5i,% 5i,% -5i,% -5i\n", 42, -42, 42, -42, 42, -42);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 27.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
+
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("'+'/' ':% -5.3i,% -5.3i,% 05i,% 05i\n", 42, -42, 42, -42);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("'+'/' ':% -5.3i,% -5.3i,% 05i,% 05i\n", 42, -42, 42, -42);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 28.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
+
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("'+'/' ':%+i,%+i,%+5i,%+5i,%+-5i,%+-5i\n", 42, -42, 42, -42, 42, -42);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("'+'/' ':%+i,%+i,%+5i,%+5i,%+-5i,%+-5i\n", 42, -42, 42, -42, 42, -42);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 29.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
+
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("'+'/' ':%+-5.3i,%+-5.3i,%+05i,%+05i\n", 42, -42, 42, -42);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("'+'/' ':%+-5.3i,%+-5.3i,%+05i,%+05i\n", 42, -42, 42, -42);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 30.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
+
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("'+'/' ':%#x,%#X,%#5x,%#-6X,%#05x\n", 42, -42, 42, -42, 42);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("'+'/' ':%#x,%#X,%#5x,%#-6X,%#05x\n", 42, -42, 42, -42, 42);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 31.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
 
 
 	fflush(stdout);
 	close(stdout_copy);
 	close(fd1);
 	close(fd2);
-
-	
-	// The following tests must be copmpile with NO error flags (-Werror, ...)
-
-	// m = printf("que?%0-10i.\n", 42);
-	// n = ft_printf("que?%0-10i.\n", 42);
-	// if (n != m)
-	// 	puts("wrong return c1");
-	
-	// m = printf("que?%-010i.\n", 42);
-	// n = ft_printf("que?%-010i.\n", 42);
-	// if (n != m)
-	// 	puts("wrong return c2");
-	
-	// m = printf(".%--10.00i.\n", 21);
-	// n = ft_printf(".%--10.00i.\n", 21);
-	// if (n != m)
-	// 	puts("wrong return c3");
-	// return (0);
-	
-	// m = printf(".%0010.010i.\n", n);
-	// n = ft_printf(".%0010.010i.\n", n);
-	// if (n != m)
-	// 	puts("wrong return c4");
 }

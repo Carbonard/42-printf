@@ -1,5 +1,21 @@
+norminette *.c *.h | grep "Error!"
+echo -e "\033[0;32mNorminette checked\033[0m"
+
 make
-cc main.c libftprintf.a libft/libft.a && ./a.out
-echo -e '\033[31mPosible errors:\033[0m'
+
+cc -Werror -Wextra -Wall main.c libftprintf.a && echo -e '\033[31mPossible wrong returns:\033[0m' && ./a.out
+
+echo -e '\033[31mPossible letal errors:\033[0m'
 diff pf.txt ft_pf.txt | cat -e
-echo -e "\033[0;31mTest finished\033[0m"
+echo -e "\033[0;32mFirst test finished\033[0m"
+
+echo ""
+
+cc main_no_cc_flags.c libftprintf.a 2>>/dev/null && echo -e '\033[31mPossible wrong returns:\033[0m' && ./a.out
+echo -e '\033[31mPossible senseless errors:\033[0m'
+diff pf.txt ft_pf.txt | cat -e
+echo -e "\033[0;32mSecond test finished\033[0m"
+
+make fclean
+
+rm -f pf.txt ft_pt.txt
