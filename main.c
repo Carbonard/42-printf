@@ -1,6 +1,7 @@
 #include "ft_printf.h"
 #include <stdio.h>
 #include <fcntl.h>
+#include <limits.h>
 
 int	main(void)
 {
@@ -319,9 +320,9 @@ int	main(void)
 	}
 
 	dup2(fd1, STDOUT_FILENO);
-	m = printf("'+'/' ':% i,% i,% 5i,% 5i,% -5i,% -5i\n", 42, -42, 42, -42, 42, -42);
+	m = printf("% i,% i,% 5i,% 5i,% -5i,% -5i\n", 42, -42, 42, -42, 42, -42);
 	fflush(stdout); dup2(fd2, STDOUT_FILENO);
-	n = ft_printf("'+'/' ':% i,% i,% 5i,% 5i,% -5i,% -5i\n", 42, -42, 42, -42, 42, -42);
+	n = ft_printf("% i,% i,% 5i,% 5i,% -5i,% -5i\n", 42, -42, 42, -42, 42, -42);
 	if (n != m)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
@@ -330,9 +331,9 @@ int	main(void)
 	}
 
 	dup2(fd1, STDOUT_FILENO);
-	m = printf("'+'/' ':% -5.3i,% -5.3i,% 05i,% 05i\n", 42, -42, 42, -42);
+	m = printf("% -5.3i,% -5.3i,% 05i,% 05i\n", 42, -42, 42, -42);
 	fflush(stdout); dup2(fd2, STDOUT_FILENO);
-	n = ft_printf("'+'/' ':% -5.3i,% -5.3i,% 05i,% 05i\n", 42, -42, 42, -42);
+	n = ft_printf("% -5.3i,% -5.3i,% 05i,% 05i\n", 42, -42, 42, -42);
 	if (n != m)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
@@ -341,9 +342,9 @@ int	main(void)
 	}
 
 	dup2(fd1, STDOUT_FILENO);
-	m = printf("'+'/' ':%+i,%+i,%+5i,%+5i,%+-5i,%+-5i\n", 42, -42, 42, -42, 42, -42);
+	m = printf("%+i,%+i,%+5i,%+5i,%+-5i,%+-5i\n", 42, -42, 42, -42, 42, -42);
 	fflush(stdout); dup2(fd2, STDOUT_FILENO);
-	n = ft_printf("'+'/' ':%+i,%+i,%+5i,%+5i,%+-5i,%+-5i\n", 42, -42, 42, -42, 42, -42);
+	n = ft_printf("%+i,%+i,%+5i,%+5i,%+-5i,%+-5i\n", 42, -42, 42, -42, 42, -42);
 	if (n != m)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
@@ -352,9 +353,9 @@ int	main(void)
 	}
 
 	dup2(fd1, STDOUT_FILENO);
-	m = printf("'+'/' ':%+-5.3i,%+-5.3i,%+05i,%+05i\n", 42, -42, 42, -42);
+	m = printf("%+-5.3i,%+-5.3i,%+05i,%+05i\n", 42, -42, 42, -42);
 	fflush(stdout); dup2(fd2, STDOUT_FILENO);
-	n = ft_printf("'+'/' ':%+-5.3i,%+-5.3i,%+05i,%+05i\n", 42, -42, 42, -42);
+	n = ft_printf("%+-5.3i,%+-5.3i,%+05i,%+05i\n", 42, -42, 42, -42);
 	if (n != m)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
@@ -363,13 +364,57 @@ int	main(void)
 	}
 
 	dup2(fd1, STDOUT_FILENO);
-	m = printf("'+'/' ':%#x,%#X,%#5x,%#-6X,%#05x\n", 42, -42, 42, -42, 42);
+	m = printf("%#x,%#X,%#5x,%#-6X,%#05x\n", 42, -42, 42, -42, 42);
 	fflush(stdout); dup2(fd2, STDOUT_FILENO);
-	n = ft_printf("'+'/' ':%#x,%#X,%#5x,%#-6X,%#05x\n", 42, -42, 42, -42, 42);
+	n = ft_printf("%#x,%#X,%#5x,%#-6X,%#05x\n", 42, -42, 42, -42, 42);
 	if (n != m)
 	{
 		dup2(stdout_copy, STDOUT_FILENO);
 		printf("\nwrong return 31.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
+
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("%#x,%#X,%#5x,%#-6X,%#05x\n", 0, INT_MAX, INT_MIN, LONG_MAX, LONG_MIN);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("%#x,%#X,%#5x,%#-6X,%#05x\n", 0, INT_MAX, INT_MIN, LONG_MAX, LONG_MIN);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 32.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
+
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("% d,% +d,% -d,% 0d,% .7d,% 3d.\n", 0, 0, 0, 0, 0, 0);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("% d,% +d,% -d,% 0d,% .7d,% 3d.\n", 0, 0, 0, 0, 0, 0);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 33.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
+
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("% d,% +d,% -d,% 0d,% .7d,% 3d.\n", LONG_MIN, LONG_MAX, INT_MIN, INT_MAX, 9223372036854775807LL, UINT_MAX);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("% d,% +d,% -d,% 0d,% .7d,% 3d.\n", LONG_MIN, LONG_MAX, INT_MIN, INT_MAX, 9223372036854775807LL, UINT_MAX);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 34.\tExpected: %d, Obtained: %d\n\n", m, n);
+		fflush(stdout);
+	}
+
+	dup2(fd1, STDOUT_FILENO);
+	m = printf("%5p,%2p,%-2p,%-2p,% .3p,% 5p,%-13p,%+-10p,%+012.30p\n", 1, -1, 1, -1, INT_MIN, INT_MAX, LONG_MIN, LONG_MAX, ULONG_MAX);
+	fflush(stdout); dup2(fd2, STDOUT_FILENO);
+	n = ft_printf("%5p,%2p,%-2p,%-2p,% .3p,% 5p,%-13p,%+-10p,%+012.30p\n", 1, -1, 1, -1, INT_MIN, INT_MAX, LONG_MIN, LONG_MAX, ULONG_MAX);
+	if (n != m)
+	{
+		dup2(stdout_copy, STDOUT_FILENO);
+		printf("\nwrong return 35.\tExpected: %d, Obtained: %d\n\n", m, n);
 		fflush(stdout);
 	}
 

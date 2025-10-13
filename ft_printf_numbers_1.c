@@ -6,7 +6,7 @@
 /*   By: rselva-2 <rselva-2@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/11 23:00:07 by rselva-2          #+#    #+#             */
-/*   Updated: 2025/10/12 14:41:02 by rselva-2         ###   ########.fr       */
+/*   Updated: 2025/10/13 01:32:56 by rselva-2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,7 +37,7 @@ size_t	pre_print_nbr_width(int sgn, t_flags *flags, size_t len)
 	if (flags->precision < 0)
 		flags->precision = 1;
 	i = 0;
-	if (flags->zero == '0' && (sgn < 0 || (sgn > 0 && flags->plus != '-')))
+	if (flags->zero == '0' && (sgn < 0 || (sgn >= 0 && flags->plus != '-')))
 	{
 		if (sgn < 0)
 			ft_putchar_fd('-', FD);
@@ -46,7 +46,7 @@ size_t	pre_print_nbr_width(int sgn, t_flags *flags, size_t len)
 		i++;
 	}
 	j = 0;
-	if ((sgn < 0 || (sgn > 0 && flags->plus != '-')) && flags->zero != '0')
+	if ((sgn < 0 || (sgn >= 0 && flags->plus != '-')) && flags->zero != '0')
 		j = 1;
 	while (flags->align == 'r' && i + j + len < flags->width
 		&& i + j + flags->precision < flags->width)
@@ -61,7 +61,7 @@ size_t	pre_print_nbr_precision(int sgn, size_t i, t_flags *flags, size_t len)
 {
 	size_t	j;
 
-	if (flags->zero != '0' && (sgn < 0 || (sgn > 0 && flags->plus != '-')))
+	if (flags->zero != '0' && (sgn < 0 || (sgn >= 0 && flags->plus != '-')))
 	{
 		if (sgn < 0)
 			ft_putchar_fd('-', FD);
